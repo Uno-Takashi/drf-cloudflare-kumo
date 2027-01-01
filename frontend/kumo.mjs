@@ -71,11 +71,12 @@ function rule(name, [element, pick = /^</, emphasis]) {
   const tag = html.match(/<[a-z][^>]*>/g).find((text) => pick.test(text));
   if (!tag) throw new Error(`Kumo renders nothing for ${name}`);
   let classes = translate(tag.match(/ class="([^"]*)"/)[1]);
-  const style = tag.match(/ style="([^"]*)"/)?.[1] ?? '';
+  let style = tag.match(/ style="([^"]*)"/)?.[1] ?? '';
   if (emphasis && style) {
     const [, inner] = html.match(/<span aria-hidden="true" class="([^"]*)"/);
     const wanted = inner.split(' ').filter((text) => /^(bg|from|to)-/.test(text)).join(' ');
-    classes += ` ${wanted} inset-shadow-[0_1px_0_0_var(--kumo-button-emphasis-bg)] hover:from-(--kumo-button-emphasis-bg)`;
+    classes += ` ${wanted} to-25% inset-shadow-[0_1px_0_0_var(--kumo-button-emphasis-bg)] hover:from-(--kumo-button-emphasis-bg)`;
+    style = style.replaceAll('var(--color-kumo-danger)', 'color-mix(in oklch, var(--color-kumo-danger), black 10%)');
   }
   return `.${name} { ${style && `${style};`} ${apply(classes)} }`;
 }
@@ -108,7 +109,7 @@ const nativeControls = () => {
   background-size: 1rem;
 }
 .kumo-select:not([multiple]):dir(rtl) { background-position: left 0.625rem center; }
-:is(.kumo-input, .kumo-input-invalid, .kumo-textarea)::placeholder { color: var(--text-color-kumo-placeholder); opacity: 1; }
+:is(.kumo-input, .kumo-input-invalid, .kumo-textarea)::placeholder { color: var(--text-color-kumo-subtle); opacity: 1; }
 @media (forced-colors: active) {
   :is(${Object.keys(LOOKS).filter((name) => /button|input|textarea|select|checkbox|radio|card$/.test(name)).map((name) => `.${name}`).join(', ')}) { border: 1px solid; }
   .kumo-checkbox, .kumo-radio { appearance: auto; }
