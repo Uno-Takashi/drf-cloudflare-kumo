@@ -1,0 +1,32 @@
+/* The names of the frame (frame.css) for the colours of Kumo, and where it meets the markup of REST framework. */
+:root {
+    --dr-page: var(--color-kumo-canvas);
+    --dr-bar: var(--color-kumo-base);
+    --dr-surface: var(--color-kumo-base);
+    --dr-text: var(--text-color-kumo-default);
+    --dr-muted: var(--text-color-kumo-subtle);
+    --dr-border: var(--color-kumo-line);
+    --dr-hover: var(--color-kumo-tint);
+    --dr-code: var(--color-kumo-recessed);
+    --dr-link: var(--text-color-kumo-link);
+    --dr-primary: var(--color-kumo-brand);
+    --dr-accent: var(--color-kumo-brand);
+    --dr-danger: var(--text-color-kumo-danger);
+    --dr-radius: 0.5rem;
+    --dr-font: var(--font-sans);
+    --dr-mono: var(--font-mono);
+}
+.tab-content {
+    display: block;
+    padding: 1.25rem;
+}
+.-login-error {
+    display: block;
+}
+.-card input.btn {
+    width: 100%;
+}
+.dropdown-menu,
+.modal-content {
+    border: 0;
+}
