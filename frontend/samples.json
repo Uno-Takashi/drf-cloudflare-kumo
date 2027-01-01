@@ -18,7 +18,15 @@
     "destructive button": {
       "html": "<button class=\"group flex w-max shrink-0 items-center font-medium select-none border-0 shadow-xs focus:outline-hidden focus-visible:ring-2 cursor-pointer disabled:cursor-not-allowed disabled:text-kumo-subtle h-9 gap-1.5 rounded-lg px-3 text-base leading-5 relative overflow-hidden bg-(--kumo-button-emphasis-bg) !text-white ring ring-(--kumo-button-emphasis-ring) focus:ring-(--kumo-button-emphasis-ring) focus-visible:ring-(--kumo-button-emphasis-ring) active:ring-(--kumo-button-emphasis-ring) disabled:opacity-50\" style=\"--kumo-button-emphasis-ring:color-mix(in oklch, var(--color-kumo-danger), black 10%);--kumo-button-emphasis-bg:color-mix(in oklch, var(--color-kumo-danger), white 30%);--kumo-button-emphasis-gradient-start:color-mix(in oklch, var(--color-kumo-danger), white 15%);--kumo-button-emphasis-gradient-end:var(--color-kumo-danger)\" type=\"button\" data-sample>Delete</button>",
       "state": "detail",
-      "ours": ".btn-danger"
+      "ours": ".btn-danger",
+      "different": {
+        "light": [
+          "backgroundColor"
+        ],
+        "dark": [
+          "backgroundColor"
+        ]
+      }
     },
     "input": {
       "html": "<input class=\"border-0 bg-kumo-control text-kumo-default ring ring-kumo-line outline-none focus:outline-hidden kumo-input-placeholder disabled:text-kumo-inactive h-9 gap-1.5 rounded-lg px-3 text-base focus:ring-[1.5px] focus:ring-kumo-focus/50\" data-sample>",
