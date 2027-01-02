@@ -38,7 +38,7 @@ classifiers = [
 
 [project.urls]
 Documentation = "https://github.com/Uno-Takashi/drf-cloudflare-kumo/tree/main/docs"
-Preview = "https://uno-takashi.github.io/drf-cloudflare-kumo/"
+Preview = "https://drf-cloudflare-kumo.u-not.app/"
 Changelog = "https://github.com/Uno-Takashi/drf-cloudflare-kumo/blob/main/CHANGELOG.md"
 Source = "https://github.com/Uno-Takashi/drf-cloudflare-kumo"
 Issues = "https://github.com/Uno-Takashi/drf-cloudflare-kumo/issues"
