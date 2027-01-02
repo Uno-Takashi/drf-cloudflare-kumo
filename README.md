@@ -57,4 +57,6 @@ DRF_CLOUDFLARE_KUMO = {
 ## Licence
 
 MIT. Parts of Kumo, Tailwind CSS and Phosphor Icons are included; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-This project is not connected with Kumo or Django REST framework.
+
+This project is not affiliated with, endorsed by or supported by Cloudflare or the Django REST framework project. "Cloudflare" and
+"Kumo" name the design that it follows and the library that it takes it from. It contains no logo of Cloudflare.
